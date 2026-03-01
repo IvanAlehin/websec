@@ -1,0 +1,49 @@
+.main-wrapper{
+    background-color: #baffc2;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 10px;
+    width: auto;
+    height: auto;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.container{
+    width: 100%;
+    text-align: center;
+}
+
+.box{
+    background-color: inherit;
+    border: 1px dashed red;
+    border-radius: 10px;
+    color: red;
+    margin: 5px;
+    font-size: 16px;
+    padding: 5px 15px;
+}
+
+.input{
+    width: 150px;
+}
+
+.operation{
+    margin: 0 20px;
+}
+
+.button{
+    margin: 25px;
+    padding: 5px 15px;
+}
+
+.result{
+    background-color: inherit;
+    border: 1px dashed red;
+    border-radius: 10px;
+    font-size: 16px;
+    color: red;
+    text-align: left;
+    font-size: 16px;
+    padding: 10px;
+}
