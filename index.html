@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <title>Calculator</title>
     <link rel="stylesheet" href="style.css">
-    <script src="calculator.js"></script>
+    <script src="calculator.js" defer></script>
 </head>
 <body>
     <div class="main-wrapper">
@@ -22,9 +22,9 @@
         </div>
         
         <div class="container">
-            <button class="box button" onclick="calculate()">подсчитать</button>
+            <button class="box button" id="calcBtn">подсчитать</button>
         </div>
-        
+
         <div class="container">
                 <p class="result" id="result"></p>
         </div>
